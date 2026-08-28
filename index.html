@@ -1,0 +1,488 @@
+<!DOCTYPE html><html lang="es"><head>
+    <meta charset="UTF-8"><meta
+    name="viewport"
+    content="width=device-width, initial-scale=1.0"
+>
+
+<meta
+    name="theme-color"
+    content="#f8eef2"
+>
+
+<title>Mis XV · MAIA</title>
+
+<link rel="stylesheet" href="style.css">
+
+</head><body><!-- =====================================
+     BOTÓN DE MÚSICA
+====================================== -->
+
+<button
+    class="musica"
+    id="botonMusica"
+    aria-label="Activar música"
+>
+    ♪
+</button>
+
+<audio id="musicaFondo" loop preload="auto">
+    <source src="audio/melodia.mp3" type="audio/mpeg">
+</audio>
+
+<!-- =====================================
+     PORTADA
+====================================== -->
+
+<header class="portada">
+
+    <div class="brillos">
+
+        <span>✦</span>
+        <span>✧</span>
+        <span>✦</span>
+        <span>✧</span>
+        <span>✦</span>
+        <span>✧</span>
+
+    </div>
+
+
+    <div class="portada-contenido">
+
+        <p class="eyebrow">
+            UNA NOCHE ESPECIAL
+        </p>
+
+
+        <p class="invitacion-texto">
+            Estás invitado/a a celebrar
+        </p>
+
+
+        <h1>
+            Mis XV
+        </h1>
+
+
+        <div class="ornamento">
+            <span></span>
+            ✦
+            <span></span>
+        </div>
+
+
+        <h2>
+            MAIA
+        </h2>
+
+
+        <p class="fecha-portada">
+            26 · 09 · 2026
+        </p>
+
+
+        <div class="scroll-indicator">
+
+            <span>
+                Deslizá para descubrir
+            </span>
+
+            <div class="flecha">
+                ↓
+            </div>
+
+        </div>
+
+    </div>
+
+</header>
+
+
+
+<!-- =====================================
+     INVITACIÓN
+====================================== -->
+
+<main>
+
+
+    <!-- BIENVENIDA -->
+
+    <section class="seccion bienvenida reveal">
+
+        <p class="eyebrow rosa">
+            CON MUCHO AMOR
+        </p>
+
+
+        <h2>
+            Quiero compartir
+            <br>
+            este momento con vos
+        </h2>
+
+
+        <div class="flor">
+            ✿
+        </div>
+
+
+        <p class="texto">
+            Hay momentos que se convierten
+            en recuerdos para toda la vida.
+        </p>
+
+
+        <p class="texto">
+            Y quiero que estés presente para
+            celebrar conmigo esta noche tan especial.
+        </p>
+
+    </section>
+
+
+
+    <!-- FECHA -->
+
+    <section class="seccion fecha-seccion reveal">
+
+        <p class="eyebrow rosa">
+            RESERVÁ LA FECHA
+        </p>
+
+
+        <div class="fecha-grande">
+            26
+        </div>
+
+
+        <h2>
+            SEPTIEMBRE
+        </h2>
+
+
+        <p class="anio">
+            2026
+        </p>
+
+
+        <div class="separador"></div>
+
+
+        <p class="hora">
+            SÁBADO · 21:00 HS
+        </p>
+
+    </section>
+
+
+
+    <!-- CUENTA REGRESIVA -->
+
+    <section class="seccion cuenta reveal">
+
+        <p class="eyebrow rosa">
+            FALTA MUY POQUITO
+        </p>
+
+
+        <h2>
+            La cuenta regresiva
+        </h2>
+
+
+        <div class="contador">
+
+            <div class="tiempo">
+                <span id="dias">00</span>
+                <small>DÍAS</small>
+            </div>
+
+
+            <div class="tiempo">
+                <span id="horas">00</span>
+                <small>HORAS</small>
+            </div>
+
+
+            <div class="tiempo">
+                <span id="minutos">00</span>
+                <small>MINUTOS</small>
+            </div>
+
+
+            <div class="tiempo">
+                <span id="segundos">00</span>
+                <small>SEGUNDOS</small>
+            </div>
+
+        </div>
+
+    </section>
+
+
+
+    <!-- EVENTO -->
+
+    <section class="seccion evento reveal">
+
+        <p class="eyebrow rosa">
+            EL GRAN DÍA
+        </p>
+
+
+        <h2>
+            Detalles del evento
+        </h2>
+
+
+        <div class="tarjetas">
+
+
+            <article class="tarjeta">
+
+                <div class="tarjeta-icono">
+                    ♡
+                </div>
+
+                <h3>
+                    Recepción
+                </h3>
+
+                <p>
+                    21:00 hs
+                </p>
+
+            </article>
+
+
+            <article class="tarjeta">
+
+                <div class="tarjeta-icono">
+                    ✦
+                </div>
+
+                <h3>
+                    Celebración
+                </h3>
+
+                <p>
+                    Toda la noche
+                </p>
+
+            </article>
+
+
+            <article class="tarjeta">
+
+                <div class="tarjeta-icono">
+                    ⌖
+                </div>
+
+                <h3>
+                    Salón
+                </h3>
+
+                <p>
+                    Sargento Suárez
+                </p>
+
+            </article>
+
+
+        </div>
+
+    </section>
+
+
+
+    <!-- UBICACIÓN -->
+
+    <section class="seccion ubicacion reveal">
+
+        <p class="eyebrow rosa">
+            ¿DÓNDE NOS ENCONTRAMOS?
+        </p>
+
+
+        <h2>
+            Ubicación
+        </h2>
+
+
+        <div class="mapa">
+
+            <iframe
+                src="https://www.google.com/maps?q=Ituzaing%C3%B3%20751%2C%20Salta%2C%20Argentina&output=embed"
+                loading="lazy"
+                allowfullscreen
+                referrerpolicy="no-referrer-when-downgrade">
+            </iframe>
+
+        </div>
+
+
+        <h3>
+            Salón Sargento Suárez
+        </h3>
+
+
+        <p class="direccion">
+            Ituzaingó 751 · Salta Capital
+        </p>
+
+
+        <a
+            class="boton boton-rosa"
+            href="https://www.google.com/maps/search/?api=1&query=Ituzaing%C3%B3+751%2C+Salta%2C+Argentina"
+            target="_blank"
+            rel="noopener"
+        >
+            Ver cómo llegar
+        </a>
+
+    </section>
+
+
+
+    <!-- DRESS CODE -->
+
+    <section class="seccion dresscode reveal">
+
+        <p class="eyebrow rosa">
+            ¿QUÉ ME PONGO?
+        </p>
+
+
+        <h2>
+            Dress Code
+        </h2>
+
+
+        <div class="icono-vestimenta">
+            ♕
+        </div>
+
+
+        <h3>
+            Elegante
+        </h3>
+
+
+        <p class="texto">
+            Queremos que te sientas cómodo/a
+            y disfrutes de una noche increíble.
+        </p>
+
+
+        
+
+
+        <div
+            class="dresscode-info"
+            id="dresscodeInfo"
+        >
+
+            <div class="recomendacion">
+                <span>✦</span>
+                <p>
+                    Vestimenta elegante o semiformal.
+                </p>
+            </div>
+
+
+            <div class="recomendacion">
+                <span>✦</span>
+                <p>
+                    Elegí un look con el que
+                    te sientas cómodo/a.
+                </p>
+            </div>
+
+
+            <div class="recomendacion">
+                <span>✦</span>
+                <p>
+                    ¡Y vení preparado/a para bailar!
+                </p>
+            </div>
+
+        </div>
+
+    </section>
+
+
+
+    <!-- CONFIRMACIÓN -->
+
+    <section class="seccion confirmacion reveal">
+
+        <p class="eyebrow rosa">
+            TE ESPERO
+        </p>
+
+
+        <h2>
+            ¿Vas a venir?
+        </h2>
+
+
+        <p class="texto">
+            Me encantaría compartir esta noche
+            tan especial con vos.
+        </p>
+
+
+        <a
+            class="boton boton-rosa"
+            href="https://wa.me/5493872233615?text=Hola%20Maia%20%F0%9F%92%97%20Quiero%20confirmar%20mi%20asistencia%20a%20tus%20XV."
+            target="_blank"
+            rel="noopener"
+        >
+            Confirmar asistencia
+        </a>
+
+    </section>
+
+
+
+    <!-- FINAL -->
+
+    <section class="final">
+
+        <div class="final-contenido">
+
+            <p>
+                CON MUCHO AMOR
+            </p>
+
+
+            <h2>
+                MAIA
+            </h2>
+
+
+            <div class="final-adorno">
+                ✦
+            </div>
+
+
+            <span>
+                26 · 09 · 2026
+            </span>
+
+        </div>
+
+    </section>
+
+</main>
+
+
+
+<!-- =====================================
+     JAVASCRIPT
+====================================== -->
+
+<script src="./script.js"></script>
+
+</body></html>
